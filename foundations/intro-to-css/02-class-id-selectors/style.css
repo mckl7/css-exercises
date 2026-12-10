@@ -1,8 +1,8 @@
 /* Add CSS Styling */
 
-p {
+.odd {
     background-color: #FFA7A7;
-    font-family: Verdana, Geneva, DejaVu Sans, "sans-serif"
+    font-family: Verdana, "DejaVu Sans", sans-serif
 }
 
 #number2 {
